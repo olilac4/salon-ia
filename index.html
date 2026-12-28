@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; connect-src https://openrouter.ai https://generativelanguage.googleapis.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Salon IA</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-title" content="Salon IA">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="side">
+  <div class="brand"><span class="mark" aria-hidden="true"></span>Salon IA</div>
+  <button class="primary wide" id="newRoom">Nouveau salon</button>
+  <nav id="rooms" aria-label="Salons"></nav>
+  <nav class="foot" aria-label="Réglages">
+    <button data-view="agents">Agents <span id="nAgents"></span></button>
+    <button data-view="account">Connexion</button>
+  </nav>
+</aside>
+<div id="scrim"></div>
+<main id="main"></main>
+<dialog id="dialog" aria-labelledby="dlgTitle"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script defer src="app.js"></script>
+</body>
+</html>
